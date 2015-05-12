@@ -15,4 +15,4 @@ is really the best way of doing this.
 - in version.php
 what the required moodle version be. 
 
-edit link doesn’t work right after first installed, but if you click on turn editing off, and turn editing back on can use Edit drop down again, same with label, which is why its weird. 
+- edit link doesn’t work right after first installed, but if you click on turn editing off, and turn editing back on can use Edit drop down again, same with label, which is why its weird. 
